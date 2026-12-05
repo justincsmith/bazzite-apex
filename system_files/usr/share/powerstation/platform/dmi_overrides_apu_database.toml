@@ -1,0 +1,169 @@
+# Orange Pi
+[[models]]
+model_name = "NEO-01"
+min_tdp = 8.0
+max_tdp = 28.0
+max_boost = 4.0
+
+# AOKZOE
+[[models]]
+model_name = "AOKZOE A1X"
+min_tdp = 4.0
+max_tdp = 30.0
+max_boost = 5.0
+
+# AYANEO
+[[models]]
+model_name = "AIR"
+min_tdp = 5.0
+max_tdp = 15.0
+max_boost = 0.0
+
+[[models]]
+model_name = "AIR Pro"
+min_tdp = 5.0
+max_tdp = 18.0
+max_boost = 0.0
+
+[[models]]
+model_name = "AIR 1S"
+min_tdp = 5.0
+max_tdp = 25.0
+max_boost = 0.0
+
+[[models]]
+model_name = "AIR 1S Limited"
+min_tdp = 5.0
+max_tdp = 25.0
+max_boost = 0.0
+
+[[models]]
+model_name = "AIR Plus"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "AYANEO 2S"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "GEEK 1S"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "SuiPlay0X1"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+# ASUS
+[[models]]
+model_name = "ROG Ally RC71L_RC71L"
+min_tdp = 5.0
+max_tdp = 30.0
+max_boost = 10.0
+
+[[models]]
+model_name = "ROG Ally RC71L"
+min_tdp = 5.0
+max_tdp = 30.0
+max_boost = 10.0
+
+[[models]]
+model_name = "ROG Ally X RC72LA_RC72LA"
+min_tdp = 5.0
+max_tdp = 30.0
+max_boost = 10.0
+
+[[models]]
+model_name = "ROG Xbox Ally RC73YA_RC73YA"
+min_tdp = 5.0
+max_tdp = 20.0
+max_boost = 10.0
+
+[[models]]
+model_name = "ROG Xbox Ally X RC73XA_RC73XA"
+min_tdp = 5.0
+max_tdp = 35.0
+max_boost = 10.0
+
+# GPD
+[[models]]
+model_name = "G1617-01"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "G1617-02"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "G1618-03"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "G1618-04"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 0.0
+
+[[models]]
+model_name = "G1618-05"
+min_tdp = 4.0
+max_tdp = 85.0
+max_boost = 20.0
+
+# MSI
+[[models]]
+model_name = "Claw A1M"
+min_tdp = 5.0
+max_tdp = 28.0
+max_boost = 5.0
+
+# OneXPlayer
+[[models]]
+model_name = "ONEXPLAYER 3"
+min_tdp = 8.0
+max_tdp = 35.0
+max_boost = 17.0
+
+[[models]]
+model_name = "ONEXPLAYER APEX"
+min_tdp = 5.0
+max_tdp = 80.0
+max_boost = 20.0
+
+[[models]]
+model_name = "ONEXPLAYER SUPER X"
+min_tdp = 8.0
+max_tdp = 80.0
+max_boost = 20.0
+
+[[models]]
+model_name = "ONEXPLAYER X1Pro"
+min_tdp = 4.0
+max_tdp = 30.0
+max_boost = 5.0
+
+[[models]]
+model_name = "ONEXPLAYER X2Mini"
+min_tdp = 3.0
+max_tdp = 45.0
+max_boost = 1.0
+
+# Framework Desktop
+[[models]]
+model_name = "Desktop (AMD Ryzen AI Max 300 Series)"
+min_tdp = 45.0
+max_tdp = 120.0
+max_boost = 20.0
